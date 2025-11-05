@@ -23,8 +23,6 @@ env/
 .env.local
 .env.*.local
 .env
-README.md
-ARTICLE.md
 
 # Logs
 *.log
