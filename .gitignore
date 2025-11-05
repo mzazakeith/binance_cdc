@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+
+# IDE
+.idea/
+.vscode/
+.claude
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env.local
+.env.*.local
+.env
+README.md
+ARTICLE.md
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Backup files
+*.old
+*.backup
