@@ -1,5 +1,5 @@
 confluent-kafka==2.3.0
-requests==2.31.0
+requests==2.32.4
 psycopg2-binary==2.9.10
 cassandra-driver==3.29.0
 python-dotenv==1.0.0
